@@ -1,0 +1,3 @@
+com.jmd.smart_school.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

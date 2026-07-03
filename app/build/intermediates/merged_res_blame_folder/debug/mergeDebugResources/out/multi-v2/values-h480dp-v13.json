@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.jmd.smart_school.app-mergeDebugResources-33:/values-h480dp-v13/values-h480dp-v13.xml",
+            "map": [
+                {
+                    "source": "/home/shivanshkumar/.gradle/caches/transforms-4/f2b84421fd8cf9cfc4defab4781d2fa7/transformed/material-1.14.0/res/values-h480dp-v13/values-h480dp-v13.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,128,198,270",
+                        "endColumns": "72,69,71,69",
+                        "endOffsets": "123,193,265,335"
+                    }
+                }
+            ]
+        }
+    ]
+}

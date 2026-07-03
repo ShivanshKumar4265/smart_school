@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/xml_data_extraction_rules.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_phone.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/phone.xml"
+    },
+    {
+        "merged": "com.jmd.smart_school.app-debug-35:/layout_activity_add_student.xml.flat",
+        "source": "com.jmd.smart_school.app-main-37:/layout/activity_add_student.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_smart_phone.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/smart_phone.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_bg_profile_circle.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/bg_profile_circle.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_guardian.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/guardian.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/xml_backup_rules.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_save.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/save.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/layout_activity_add_student.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/layout/activity_add_student.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_baseline_edit_24.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/baseline_edit_24.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_person.xml.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/person.xml"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/drawable_user.png.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/drawable/user.png"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-debug-35:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/shivanshkumar/.gradle/daemon/8.7/com.jmd.smart_school.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    }
+]
