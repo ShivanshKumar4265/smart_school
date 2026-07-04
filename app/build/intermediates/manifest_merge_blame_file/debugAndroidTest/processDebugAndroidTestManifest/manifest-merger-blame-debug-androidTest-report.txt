@@ -3,24 +3,24 @@
 3    package="com.jmd.smart_school.test" >
 4
 5    <uses-sdk
-5-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:5:5-74
+5-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:5:5-74
 6        android:minSdkVersion="25"
-6-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:5:15-41
+6-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:5:15-41
 7        android:targetSdkVersion="34" />
-7-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:5:42-71
+7-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:5:42-71
 8
 9    <instrumentation
-9-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:11:5-15:70
+9-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:11:5-15:70
 10        android:name="androidx.test.runner.AndroidJUnitRunner"
-10-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:11:22-76
+10-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:11:22-76
 11        android:functionalTest="false"
-11-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:14:22-52
+11-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:14:22-52
 12        android:handleProfiling="false"
-12-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:13:22-53
+12-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:13:22-53
 13        android:label="Tests for com.jmd.smart_school"
-13-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:15:22-68
+13-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:15:22-68
 14        android:targetPackage="com.jmd.smart_school" />
-14-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:12:22-66
+14-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:12:22-66
 15
 16    <queries>
 16-->[androidx.test:runner:1.7.0] /home/shivanshkumar/.gradle/caches/transforms-4/2b4cceea10aaa7bea2ccd7c6d0966ca1/transformed/runner-1.7.0/AndroidManifest.xml:24:5-28:15
@@ -40,12 +40,12 @@
 22-->[androidx.test:core:1.7.0] /home/shivanshkumar/.gradle/caches/transforms-4/b477ac6dc5ac6310e6df16bf95536137/transformed/core-1.7.0/AndroidManifest.xml:24:22-69
 23
 24    <application
-24-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:7:5-9:19
+24-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:7:5-9:19
 25        android:debuggable="true"
 26        android:extractNativeLibs="false" >
 27        <uses-library android:name="android.test.runner" />
-27-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:8:9-60
-27-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest707131855121092643.xml:8:23-57
+27-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:8:9-60
+27-->/home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest8293344652246007822.xml:8:23-57
 28
 29        <activity
 29-->[androidx.test:core:1.7.0] /home/shivanshkumar/.gradle/caches/transforms-4/b477ac6dc5ac6310e6df16bf95536137/transformed/core-1.7.0/AndroidManifest.xml:27:9-34:20

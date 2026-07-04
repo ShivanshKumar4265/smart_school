@@ -38,7 +38,16 @@ drawable smart_phone
 drawable user
 id addStudentActivity
 id btnEdit
-id btnSaveStudent
+id btn_SaveStudent
+id cb_SameAddress
+id et_aadharNumber
+id et_class
+id et_fullName
+id et_guardianAddress
+id et_guardianName
+id et_guardianPhoneNumber
+id et_phoneNumber
+id et_residentialAddress
 id imgProfile
 id main
 layout activity_add_student

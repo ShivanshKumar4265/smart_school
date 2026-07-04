@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.jmd.smart_school.app-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "com.jmd.smart_school.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jmd.smart_school.app-mergeDebugResources-39:/layout/activity_add_student.xml",
+        "source": "com.jmd.smart_school.app-main-42:/layout/activity_add_student.xml"
+    }
+]
