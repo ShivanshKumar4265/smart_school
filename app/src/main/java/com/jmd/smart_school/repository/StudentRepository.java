@@ -1,6 +1,7 @@
 package com.jmd.smart_school.repository;
 
 import android.content.Context;
+import android.util.Log;
 
 import androidx.lifecycle.MutableLiveData;
 
@@ -8,6 +9,7 @@ import com.jmd.smart_school.database.AppDatabase;
 import com.jmd.smart_school.database.dao.StudentDao;
 import com.jmd.smart_school.database.entity.StudentEntity;
 import com.jmd.smart_school.services.AppExecutors;
+import com.jmd.smart_school.utils.callbacks.InsertCallback;
 
 import java.util.Calendar;
 import java.util.concurrent.Callable;
@@ -19,7 +21,6 @@ import java.util.concurrent.Future;
 public class StudentRepository {
     private final StudentDao studentDao;
 
-    public final MutableLiveData<Long> insertStudentResult = new MutableLiveData<>();
 
     public StudentRepository(Context context) {
         AppDatabase db = AppDatabase.getInstance(context);
@@ -27,7 +28,7 @@ public class StudentRepository {
     }
 
 
-    public void insert(StudentEntity studentEntity) {
+    public void insert(StudentEntity studentEntity, InsertCallback callback) {
 
         ExecutorService insertExecutor = AppExecutors.getInstance().databaseExecutor();
 
@@ -37,26 +38,17 @@ public class StudentRepository {
                 try {
 
                     long result = studentDao.insert(studentEntity);
-                    insertStudentResult.postValue(result);
+                    callback.onSuccess(result);
 
                 } catch (Exception e) {
-
-                    insertStudentResult.postValue(-1L);
+                    Log.d("[Stalker] insert Student Exception", e.getMessage());
+                    callback.onError(e);
 
                 }
 
             }
         };
-
         insertExecutor.execute(runnable);
-
     }
-
-    public MutableLiveData<Long> getInsertStudentResult() {
-
-        return insertStudentResult;
-
-    }
-
 
 }

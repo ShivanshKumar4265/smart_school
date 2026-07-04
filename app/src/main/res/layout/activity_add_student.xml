@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     android:background="?android:windowBackground"
     android:orientation="vertical"
-    tools:context=".activity.AddStudentActivity">
+    tools:context=".ui.activity.AddStudentActivity">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -67,8 +67,9 @@
 
                         <ImageView
                             android:id="@+id/imgProfile"
-                            android:layout_width="50dp"
-                            android:layout_height="50dp"
+                            android:padding="@dimen/_16ssp"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
                             android:layout_gravity="center"
                             android:src="@drawable/person"
                             app:tint="?attr/colorOnSurfaceVariant" />
@@ -155,7 +156,7 @@
                     android:id="@+id/et_class"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:inputType="none" />
+                    android:inputType="textAutoComplete" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
@@ -173,6 +174,29 @@
                     android:inputType="textMultiLine"
                     android:lines="3" />
             </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="Status"
+                app:boxBackgroundColor="?attr/colorSurfaceVariant"
+                app:boxCornerRadiusBottomEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxStrokeColor="?attr/colorPrimary"
+                app:hintTextColor="?attr/colorPrimary">
+
+                <AutoCompleteTextView
+                    android:id="@+id/et_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textAutoComplete" />
+            </com.google.android.material.textfield.TextInputLayout>
+
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -249,6 +273,7 @@
 
             <com.google.android.material.textfield.TextInputLayout
                 style="@style/Widget.App.FormInput"
+                android:id="@+id/guardianAddressLayout"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="24dp"

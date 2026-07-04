@@ -1,30 +1,71 @@
 package com.jmd.smart_school.pojo;
 
+import android.net.Uri;
+import android.net.http.UrlRequest;
+
 public class StudentPojo {
     private String fullName;
     private String phoneNumber;
     private String aadharNumber;
     private String clas;
     private String address;
-
+    private String status;
     private GuardianPojo guardianPojo;
+    private String image;
 
-    public StudentPojo(String fullName, String phoneNumber, String aadharNumber, String clas, String address, GuardianPojo guardianPojo) {
+
+    public StudentPojo(
+            String fullName,
+            String phoneNumber,
+            String aadharNumber,
+            String clas,
+            String address,
+            String status,
+            String image,
+            GuardianPojo guardianPojo
+    ) {
         this.fullName = fullName;
         this.phoneNumber = phoneNumber;
+        this.image = image;
         this.aadharNumber = aadharNumber;
         this.clas = clas;
         this.address = address;
+        this.status = status;
         this.guardianPojo = guardianPojo;
     }
 
-
-    public StudentPojo(String fullName, String phoneNumber, String aadharNumber, String clas, String address) {
+    public StudentPojo(
+            String fullName,
+            String phoneNumber,
+            String aadharNumber,
+            String clas,
+            String address,
+            String status,
+            String image
+    ) {
         this.fullName = fullName;
         this.phoneNumber = phoneNumber;
+        this.image = image;
         this.aadharNumber = aadharNumber;
         this.clas = clas;
         this.address = address;
+        this.status = status;
+    }
+
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        status = status;
+    }
+
+    public String getImageUri() {
+        return image;
+    }
+    public void setImageUri(String image) {
+        this.image = image;
     }
 
     public String getFullName() {

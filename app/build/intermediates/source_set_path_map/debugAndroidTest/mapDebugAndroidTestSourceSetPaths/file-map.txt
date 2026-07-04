@@ -1,5 +1,0 @@
-com.jmd.smart_school.test.app-core-1.7.0-0 /home/shivanshkumar/.gradle/caches/transforms-4/b477ac6dc5ac6310e6df16bf95536137/transformed/core-1.7.0/res
-com.jmd.smart_school.test.app-androidTest-1 /home/shivanshkumar/projects/personal/smart_school/app/build/generated/res/resValues/androidTest/debug
-com.jmd.smart_school.test.app-mergeDebugAndroidTestResources-2 /home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
-com.jmd.smart_school.test.app-mergeDebugAndroidTestResources-3 /home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
-com.jmd.smart_school.test.app-debugAndroidTest-4 /home/shivanshkumar/projects/personal/smart_school/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

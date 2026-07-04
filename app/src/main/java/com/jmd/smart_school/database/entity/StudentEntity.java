@@ -2,50 +2,50 @@ package com.jmd.smart_school.database.entity;
 
 import androidx.room.Entity;
 import androidx.room.ColumnInfo;
+import androidx.room.Index;
 import androidx.room.PrimaryKey;
 
-@Entity(tableName = "students")
+@Entity(
+        tableName = "students",
+        indices = {
+                @Index(value = {"aadhar_number"}, unique = true),
+                @Index(value = {"roll_number"}, unique = true)
+        }
+)
 public class StudentEntity {
 
     @PrimaryKey(autoGenerate = true)
     @ColumnInfo(name = "id")
     private Long id;
 
-    @ColumnInfo(name = "admission_no")
-    private String admissionNo;
-
     @ColumnInfo(name = "roll_number")
     private String rollNumber;
-
-    @ColumnInfo(name = "class_id")
-    private int classId;
 
     @ColumnInfo(name = "name")
     private String name;
 
-    @ColumnInfo(name = "gender")
-    private String gender;
+    @ColumnInfo(name = "phone_number")
+    private String phoneNumber;
 
-    @ColumnInfo(name = "dob")
-    private String dob; // Stored as ISO date string (YYYY-MM-DD) or long timestamp
+    @ColumnInfo(name = "aadhar_number")
+    private String aadharNumber;
 
+    @ColumnInfo(name = "class")
+    private String classes;
 
+    @ColumnInfo(name = "address")
+    private String address;
 
+    @ColumnInfo(name = "status")
+    private String status;
     @ColumnInfo(name = "guardian_id")
     private String guardian_id;
 
     @ColumnInfo(name = "photo")
-    private String photo; // Stores file path or URI string to the saved image
-
-    @ColumnInfo(name = "address_id")
-    private String addressId;
-
-    @ColumnInfo(name = "status")
-    private int status; // e.g., 1 = Active, 0 = Inactive
+    private String photo;
 
     @ColumnInfo(name = "created_at")
-    private long createdAt; // Unix timestamp (System.currentTimeMillis())
-
+    private long createdAt;
     @ColumnInfo(name = "updated_at")
     private long updatedAt;
 
@@ -55,30 +55,56 @@ public class StudentEntity {
     @ColumnInfo(name = "deleted_at")
     private long deletedAt;
 
-    // ==========================================
-    // Constructor
-    // ==========================================
     public StudentEntity() {
     }
 
-    // ==========================================
-    // Getters and Setters
-    // ==========================================
+    public StudentEntity( String rollNumber, String name, String phoneNumber, String aadharNumber, String classes, String address, String status, String guardian_id, String photo, long createdAt, long updatedAt, long syncedAt, long deletedAt) {
+        this.rollNumber = rollNumber;
+        this.name = name;
+        this.phoneNumber = phoneNumber;
+        this.aadharNumber = aadharNumber;
+        this.classes = classes;
+        this.address = address;
+        this.status = status;
+        this.guardian_id = guardian_id;
+        this.photo = photo;
+        this.createdAt = createdAt;
+        this.updatedAt = updatedAt;
+        this.syncedAt = syncedAt;
+        this.deletedAt = deletedAt;
+    }
+
+    public StudentEntity(String rollNumber, String name, String phoneNumber, String aadharNumber, String classes, String address, String status, String photo, long createdAt, long updatedAt, long syncedAt, long deletedAt) {
+        
+        this.rollNumber = rollNumber;
+        this.name = name;
+        this.phoneNumber = phoneNumber;
+        this.aadharNumber = aadharNumber;
+        this.classes = classes;
+        this.address = address;
+        this.status = status;
+        this.photo = photo;
+        this.createdAt = createdAt;
+        this.updatedAt = updatedAt;
+        this.syncedAt = syncedAt;
+        this.deletedAt = deletedAt;
+    }
+
+    public String getClasses() {
+        return classes;
+    }
+
+    public void setClasses(String classes) {
+        this.classes = classes;
+    }
+
     public Long getId() {
         return id;
     }
 
     public void setId(Long id) {
         this.id = id;
-    }
-
-    public String getAdmissionNo() {
-        return admissionNo;
-    }
-
-    public void setAdmissionNo(String admissionNo) {
-        this.admissionNo = admissionNo;
-    }
+    }  //2026-SHI-2AD0
 
     public String getRollNumber() {
         return rollNumber;
@@ -86,14 +112,6 @@ public class StudentEntity {
 
     public void setRollNumber(String rollNumber) {
         this.rollNumber = rollNumber;
-    }
-
-    public int getClassId() {
-        return classId;
-    }
-
-    public void setClassId(int classId) {
-        this.classId = classId;
     }
 
     public String getName() {
@@ -104,23 +122,53 @@ public class StudentEntity {
         this.name = name;
     }
 
-    public String getGender() {
-        return gender;
+    public String getPhoneNumber() {
+        return phoneNumber;
     }
 
-    public void setGender(String gender) {
-        this.gender = gender;
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
     }
 
-    public String getDob() {
-        return dob;
+    public String getAadharNumber() {
+        return aadharNumber;
     }
 
-    public void setDob(String dob) {
-        this.dob = dob;
+    public void setAadharNumber(String aadharNumber) {
+        this.aadharNumber = aadharNumber;
     }
 
+    public String getclasses() {
+        return classes;
+    }
 
+    public void setclasses(String classes) {
+        this.classes = classes;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public String getGuardian_id() {
+        return guardian_id;
+    }
+
+    public void setGuardian_id(String guardian_id) {
+        this.guardian_id = guardian_id;
+    }
 
     public String getPhoto() {
         return photo;
@@ -128,15 +176,6 @@ public class StudentEntity {
 
     public void setPhoto(String photo) {
         this.photo = photo;
-    }
-
-
-    public int getStatus() {
-        return status;
-    }
-
-    public void setStatus(int status) {
-        this.status = status;
     }
 
     public long getCreatedAt() {
@@ -169,22 +208,5 @@ public class StudentEntity {
 
     public void setDeletedAt(long deletedAt) {
         this.deletedAt = deletedAt;
-    }
-
-
-    public String getGuardian_id() {
-        return guardian_id;
-    }
-
-    public void setGuardian_id(String guardian_id) {
-        this.guardian_id = guardian_id;
-    }
-
-    public String getAddressId() {
-        return addressId;
-    }
-
-    public void setAddressId(String addressId) {
-        this.addressId = addressId;
     }
 }

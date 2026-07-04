@@ -1,20 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Shifted Tones for Accessible Dark Mode Contrast -->
-    <color name="md_theme_dark_primary">#ADC6FF</color> <!-- Softer Blue -->
-    <color name="md_theme_dark_onPrimary">#002E6A</color>
+    <color name="md_theme_primary">#ADC6FF</color>
+    <color name="md_theme_onPrimary">#002E6A</color>
+    <color name="md_theme_secondary">#4CD9E6</color>
+    <color name="md_theme_onSecondary">#00363A</color>
+    <color name="md_theme_tertiary">#FFB85A</color>
+    <color name="md_theme_onTertiary">#4B2800</color>
 
-    <color name="md_theme_dark_secondary">#4CD9E6</color> <!-- Softer Teal -->
-    <color name="md_theme_dark_onSecondary">#00363A</color>
-
-    <color name="md_theme_dark_tertiary">#FFB85A</color> <!-- Softer Orange -->
-    <color name="md_theme_dark_onTertiary">#4B2800</color>
-
-    <!-- Deep Charcoal/Slate Foundations -->
-    <color name="md_theme_dark_background">#111318</color>
-    <color name="md_theme_dark_onBackground">#E2E2E6</color>
-    <color name="md_theme_dark_surface">#111318</color>
-    <color name="md_theme_dark_surfaceVariant">#43474E</color>
-    <color name="md_theme_dark_onSurface">#E2E2E6</color>
-    <color name="md_theme_dark_outline">#8C9199</color>
+    <color name="md_theme_background">#111318</color>
+    <color name="md_theme_onBackground">#E2E2E6</color>
+    <color name="md_theme_surface">#111318</color>
+    <color name="md_theme_surfaceVariant">#43474E</color>
+    <color name="md_theme_onSurface">#E2E2E6</color>
+    <color name="md_theme_outline">#8C9199</color>
 </resources>
