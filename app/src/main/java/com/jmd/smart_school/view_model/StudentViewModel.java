@@ -11,12 +11,17 @@ import com.jmd.smart_school.database.entity.StudentEntity;
 import com.jmd.smart_school.pojo.GuardianPojo;
 import com.jmd.smart_school.pojo.StudentPojo;
 import com.jmd.smart_school.repository.StudentRepository;
+import com.jmd.smart_school.services.AppExecutors;
 import com.jmd.smart_school.utils.Validator;
+import com.jmd.smart_school.utils.callbacks.FoundCallback;
 import com.jmd.smart_school.utils.callbacks.InsertCallback;
 
 public class StudentViewModel extends AndroidViewModel {
 
     private final MutableLiveData<String> validationError =
+            new MutableLiveData<>();
+
+    private final MutableLiveData<String> dupLicateError =
             new MutableLiveData<>();
     private final MutableLiveData<Boolean> isLoading =
             new MutableLiveData<>();
@@ -25,6 +30,9 @@ public class StudentViewModel extends AndroidViewModel {
             new MutableLiveData<>();
 
     private final MutableLiveData<String> successMessage =
+            new MutableLiveData<>();
+
+    private final MutableLiveData<Boolean> isStudentInsertSuccess =
             new MutableLiveData<>();
     private final StudentRepository studentRepository;
 
@@ -46,23 +54,33 @@ public class StudentViewModel extends AndroidViewModel {
         return successMessage;
     }
 
+    public LiveData<String> getDuplicateError() {
+        return dupLicateError;
+    }
+
+    public LiveData<Boolean> getIsInsertSuccess() {
+        return isStudentInsertSuccess;
+    }
+
     public void insertStudent(StudentEntity studentEntity) {
-        studentRepository.insert(studentEntity, new InsertCallback() {
+        studentRepository.insert(studentEntity, new InsertCallback<Long>() {
             @Override
-            public void onSuccess(long rowId) {
+            public void onSuccess(Long rowId) {
                 isLoading.postValue(false);
                 if (rowId > 0) {
                     successMessage.postValue("Student Added Successfully");
+                    isStudentInsertSuccess.postValue(true);
                 } else {
                     errorMessage.postValue("Failed to add student");
+                    isStudentInsertSuccess.postValue(false);
                 }
             }
 
             @Override
             public void onError(Exception e) {
                 isLoading.postValue(false);
-
                 errorMessage.postValue(e.getMessage());
+                isStudentInsertSuccess.postValue(false);
             }
         });
     }
@@ -119,33 +137,46 @@ public class StudentViewModel extends AndroidViewModel {
             return;
         }
 
-        long currentTime;
-        if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
-            // For modern devices, use LocalDate
-            currentTime = java.time.LocalDate.now().toEpochDay();
-        } else {
-            // For older devices, convert current time to days
-            currentTime = System.currentTimeMillis() / (24 * 60 * 60 * 1000);
-        }
+        AppExecutors.getInstance().databaseExecutor().execute(
+                new Runnable() {
+                    @Override
+                    public void run() {
+                        StudentEntity existingStudentByPhone = studentRepository.findByPhoneNumberAsync(studentPojo.getPhoneNumber().trim());
+                        if (existingStudentByPhone != null) {
+                            dupLicateError.postValue("A student with this phone number already exists.");
+                            isLoading.postValue(false);
+                            return;
+                        }
 
+                        StudentEntity existingStudentByAadhar = studentRepository.findByAadharAsync(studentPojo.getAadharNumber().trim().replace(" ", ""));
+                        if (existingStudentByAadhar != null) {
+                            dupLicateError.postValue("A student with this Aadhaar number already exists.");
+                            isLoading.postValue(false);
+                            return;
+                        }
 
-        insertStudent(
-                new StudentEntity(
-                        Validator.generateRollNumber(studentPojo.getFullName()),
-                        studentPojo.getFullName(),
-                        studentPojo.getPhoneNumber(),
-                        studentPojo.getAadharNumber().replace(" ", ""),
-                        studentPojo.getClas(),
-                        studentPojo.getAddress(),
-                        studentPojo.getStatus(),
-                        null,
-                        studentPojo.getImageUri(),
-                        currentTime,
-                        currentTime,
-                        0,
-                        0
-                )
+                        long currentTime = System.currentTimeMillis();
+                        insertStudent(
+                                new StudentEntity(
+                                        Validator.generateRollNumber(studentPojo.getFullName()),
+                                        studentPojo.getFullName(),
+                                        studentPojo.getPhoneNumber(),
+                                        studentPojo.getAadharNumber().replace(" ", ""),
+                                        studentPojo.getClas(),
+                                        studentPojo.getAddress(),
+                                        studentPojo.getStatus(),
+                                        null,
+                                        studentPojo.getImageUri(),
+                                        currentTime,
+                                        currentTime,
+                                        0,
+                                        0
+                                )
+                        );
+                    }
+                }
         );
+
 
     }
 }

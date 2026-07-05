@@ -15,6 +15,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.lifecycle.Observer;
 import androidx.lifecycle.ViewModelProvider;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
@@ -161,11 +162,28 @@ public class AddStudentActivity extends AppCompatActivity {
         });
 
 
+        studentViewModel.getDuplicateError().observe(this, message -> {
+
+            Toast.makeText(this,
+                    message,
+                    Toast.LENGTH_SHORT).show();
+
+        });
+
+
+        studentViewModel.getIsInsertSuccess().observe(AddStudentActivity.this, new androidx.lifecycle.Observer<Boolean>() {
+            @Override
+            public void onChanged(Boolean isSuccess) {
+                if (isSuccess != null && isSuccess) {
+                    finish();
+                }
+            }
+        });
+
     }
 
     private void initialization() {
         studentViewModel = new ViewModelProvider(this).get(StudentViewModel.class);
-        ;
     }
 
     private void onButtonClicks() {
